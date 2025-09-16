@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Hospital Management System</title>
+  <style>
+    /* Reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background-color: #f7f9fc;
+      color: #2c3e50;
+      line-height: 1.6;
+    }
+
+    header {
+      background-color: #2980b9;
+      color: white;
+      padding: 20px 10px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin-bottom: 10px;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+    }
+
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 4px;
+      transition: background-color 0.3s ease;
+    }
+
+    nav ul li a:hover {
+      background-color: #1f618d;
+    }
+
+    main {
+      max-width: 1000px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    section {
+      background-color: white;
+      margin-bottom: 40px;
+      padding: 25px 30px;
+      border-radius: 8px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    }
+
+    section h2 {
+      color: #2980b9;
+      margin-bottom: 15px;
+      border-bottom: 3px solid #2980b9;
+      display: inline-block;
+      padding-bottom: 5px;
+    }
+
+    section ul {
+      list-style: disc inside;
+      margin-top: 10px;
+    }
+
+    footer {
+      background-color: #2c3e50;
+      color: white;
+      text-align: center;
+      padding: 20px 10px;
+      font-size: 0.9rem;
+    }
+
+    /* Responsive nav on smaller screens */
+    @media (max-width: 600px) {
+      nav ul {
+        flex-direction: column;
+        gap: 15px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>CityCare Hospital Management</h1>
+    <nav>
+      <ul>
+        <li><a href="#patients">Patients</a></li>
+        <li><a href="#doctors">Doctors</a></li>
+        <li><a href="#appointments">Appointments</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="patients">
+      <h2>Patients</h2>
+      <p>Manage patient records efficiently and securely.</p>
+      <ul>
+        <li>Patient Registration</li>
+        <li>Medical History</li>
+        <li>Billing and Payments</li>
+      </ul>
+    </section>
+
+    <section id="doctors">
+      <h2>Doctors</h2>
+      <p>Manage doctor profiles and schedules.</p>
+      <ul>
+        <li>Doctor Profiles</li>
+        <li>Specializations</li>
+        <li>Work Schedules</li>
+      </ul>
+    </section>
+
+    <section id="appointments">
+      <h2>Appointments</h2>
+      <p>Schedule and track patient appointments.</p>
+      <ul>
+        <li>Appointment Booking</li>
+        <li>Rescheduling & Cancellation</li>
+        <li>Notifications & Reminders</li>
+      </ul>
+    </section>
+
+    <section id="contact">
+      <h2>Contact Us</h2>
+      <p>CityCare Hospital</p>
+      <p>123 Wellness Blvd, Healthy City</p>
+      <p>Phone: +1 (555) 987-6543</p>
+      <p>Email: support@citycarehospital.com</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 CityCare Hospital. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
